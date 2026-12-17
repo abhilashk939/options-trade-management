@@ -1,0 +1,12 @@
+[project]
+name = "quant-options-execution-engine"
+version = "1.0.0"
+description = "Event-Driven Derivatives Execution Engine, L2 Microstructure Slippage Simulator & QuantStats Research Framework for Indian Index Options"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-q"

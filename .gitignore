@@ -1,0 +1,31 @@
+# Secrets & Environment
+.env
+*.key
+*.pem
+*.string
+*.session*
+
+# Runtime Data & Logs (keep sample_results/ and replay test fixtures)
+data/*
+!data/sample_results/
+!data/sample_results/**
+!data/all_historical_trades.json
+!data/nov23_candles_cache.json
+!data/nov23_sample_signals.json
+logs/
+*.log
+
+# Python / Testing
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+venv/
+.venv/
+dist/
+build/
+*.egg-info/
+.DS_Store
+Thumbs.db
